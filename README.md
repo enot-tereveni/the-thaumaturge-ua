@@ -4,7 +4,7 @@
 
 Варшава 1905 року. Тауматург Віктор Шульський читає на речах сліди чужих почуттів і приборкує демонів, що живляться людськими вадами.
 
-## [Завантажити 1.2](https://github.com/enot-tereveni/the-thaumaturge-ua/releases/latest/download/UA_the_thaumaturge.zip) (1,6 МБ)
+## [Завантажити 1.3](https://github.com/enot-tereveni/the-thaumaturge-ua/releases/latest/download/UA_the_thaumaturge.zip) (1,6 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/the-thaumaturge.html).
 
