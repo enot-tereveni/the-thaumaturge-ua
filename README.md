@@ -4,7 +4,7 @@
 
 Варшава 1905 року. Тауматург Віктор Шульський читає на речах сліди чужих почуттів і приборкує демонів, що живляться людськими вадами.
 
-## [Завантажити 1.1](https://github.com/enot-tereveni/the-thaumaturge-ua/releases/latest/download/UA_the_thaumaturge.zip) (1,6 МБ)
+## [Завантажити 1.2](https://github.com/enot-tereveni/the-thaumaturge-ua/releases/latest/download/UA_the_thaumaturge.zip) (1,6 МБ)
 
 Скріншоти, версії й новини — [на сторінці гри](https://necro-raccoon.github.io/games/the-thaumaturge.html).
 
@@ -21,9 +21,9 @@
 2. Запустіть `Install_UA.bat`. Гру в стандартній теці Steam він знайде сам, інакше попросить показати, де вона лежить.
 3. У грі: Settings → Language → Texts language → Українська. Це окрема мова, озвучку вибирають окремо.
 
-Linux і Steam Deck: у режимі робочого столу запустіть `Install_UA_Linux.sh` із того самого архіву.
+Linux і Steam Deck: у режимі робочого столу запустіть `Install_UA_Linux.sh` із того самого архіву. Цей встановлювач пробний: на Linux цієї гри ще ніхто не перевіряв. Якщо щось не так, напишіть нам.
 
-Прибрати переклад: `Uninstall_UA.bat`.
+Прибрати переклад: `Uninstall_UA.bat`, на Linux — `Uninstall_UA_Linux.sh`.
 
 ## Знайшли помилку?
 
